@@ -1,4 +1,3 @@
 Welcome to the heavens-docker wiki!
 
-Heavens-docker is the repository we use to store all of our docker-related goodness.
-
+We have containerized all of our applications and heavens-docker is where we store the docker-compose scripts to bring up each of the applications.
